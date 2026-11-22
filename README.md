@@ -8,7 +8,7 @@ As the developer, you should build your project in `app/`, and leave `engine/` l
 
 All source code was designed and written manually without AI.
 
-## Examples
+## Example
 
 ### Available `app/`
 
@@ -20,33 +20,6 @@ The currently available application in `app/` is the source code for a simple sc
   </tr>
 </table>
 
-### Voxelverse 
-
-The following screenshots are taken from *Voxelverse*, a project of mine, which uses the same source code in `engine/` for its core. 
-
-Earth-like Terrain:
-
-<table>
-  <tr>
-    <td rowspan="2"><img src="assets/geology.png" alt="Geology" width="600"></td>
-    <td><img src="assets/meteorite.png" alt="Meteorite" width="300"></td>
-  </tr>
-  <tr>
-    <td><img src="assets/mountain_forest.png" alt="Mountain forest" width="300"></td>
-  </tr>
-</table>
-
-Otherworldly Terrain:
-
-<table>
-  <tr>
-    <td rowspan="2"><img src="assets/moon.png" alt="Moon" width="600"></td>
-    <td><img src="assets/red_planet.png" alt="Red planet" width="300"></td>
-  </tr>
-  <tr>
-    <td><img src="assets/blue_planet.png" alt="Blue planet" width="300"></td>
-  </tr>
-</table>
 ## Requirements
 
 - GLFW
